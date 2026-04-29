@@ -1,0 +1,65 @@
+Create a Map with data type String for Key and Integer for Values and print the same;
+
+package DailyTask;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class Mapaasign1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Map<String, Integer> map = new HashMap<>();
+		
+		map.put("Apple", 10);
+		map.put("Banana", 20); 
+		map.put("Orange", 15);
+		map.put("Mango", 25);
+		
+		System.out.println("Map values: " + map);
+		
+		for (Map.Entry<String, Integer> entry : map.entrySet()) {
+			System.out.println(entry.getKey() + " : " + entry.getValue()); }
+
+	}
+
+}
+
+2. Write a program to handle exception
+
+package DailyTask;
+
+import java.util.Scanner;
+
+public class Exceptionassign {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc = new Scanner(System.in);
+		
+		try { 
+			System.out.print("Enter a number: "); 
+			int num = sc.nextInt(); 
+			int result = 100 / num;
+			
+			System.out.println("Result: " + result);
+		}
+		catch (ArithmeticException e) { 
+			System.out.println("Error: Cannot divide by zero!");
+			}
+		catch (Exception e) { 
+			System.out.println("Invalid input! Please enter a valid number.");
+			}
+		finally {
+			System.out.println("Execution completed.");
+			
+			sc.close(); 
+			}
+		
+		
+
+	}
+
+}
+
